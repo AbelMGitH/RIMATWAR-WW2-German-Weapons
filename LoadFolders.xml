@@ -8,4 +8,13 @@
         <li IfModActive="OskarPotocki.VanillaFactionsExpanded.Core">MVCF</li>
         <li IfModActive="OskarPotocki.VanillaFactionsExpanded.Core_copy">MVCF</li>
     </v1.6>
+    <v1.7>
+        <li>/</li>
+        <li IfModActive="Ludeon.RimWorld.Ideology">Ideology</li>
+        <li IfModActive="Ludeon.RimWorld.Ideology_copy">Ideology</li>
+        <li IfModActive="CETeam.CombatExtended">CE</li>
+        <li IfModActive="CETeam.CombatExtended_copy">CE</li>
+        <li IfModActive="OskarPotocki.VanillaFactionsExpanded.Core">MVCF</li>
+        <li IfModActive="OskarPotocki.VanillaFactionsExpanded.Core_copy">MVCF</li>
+    </v1.7>
 </loadFolders>
